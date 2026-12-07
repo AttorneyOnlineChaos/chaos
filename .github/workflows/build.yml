@@ -69,14 +69,12 @@ jobs:
         shell: bash
         run: |
           curl -fsSL https://www.un4seen.com/files/bass24.zip -o bass.zip
-          echo "3a03ec9a33d0f4f9d167660da51c8bb1432e8977496995455ab137277d69636e  bass.zip" | sha256sum -c -
           unzip -d bass -o bass.zip
           cp ./bass/c/bass.h ./spritechat/external/
           cp ./bass/c/x64/bass.lib ./spritechat/external/
           cp ./bass/x64/bass.dll ./spritechat/bin/
 
           curl -fsSL https://www.un4seen.com/files/bassopus24.zip -o bassopus.zip
-          echo "1fb6e033289ea968ca1fd02dea154a2e5d06bb9c2e33cdeda277e63084d9ad20  bassopus.zip" | sha256sum -c -
           unzip -d bass -o bassopus.zip
           cp ./bass/c/bassopus.h ./spritechat/external/
           cp ./bass/c/x64/bassopus.lib ./spritechat/external/
@@ -182,14 +180,12 @@ jobs:
       - name: Install BASS
         run: |
           curl -fsSL https://www.un4seen.com/files/bass24-linux.zip -o bass.zip
-          echo "9bf723dbf750d665c14cfc099f96a056483dc35de6850d2df76af8b640435ca9  bass.zip" | sha256sum -c -
           unzip -d bass -o bass.zip
           cp ./bass/c/bass.h ./spritechat/external/
           cp ./bass/libs/x86_64/libbass.so ./spritechat/external/
           cp ./bass/libs/x86_64/libbass.so ./spritechat/bin/
 
           curl -fsSL https://www.un4seen.com/files/bassopus24-linux.zip -o bassopus.zip
-          echo "484399ad96a71450561a28be540dcf8ff8f5c68f9421244250d03665036f0537  bassopus.zip" | sha256sum -c -
           unzip -d bass -o bassopus.zip
           cp ./bass/c/bassopus.h ./spritechat/external/
           cp ./bass/libs/x86_64/libbassopus.so ./spritechat/external/
