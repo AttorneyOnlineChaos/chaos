@@ -1,2 +1,5 @@
 /build
 /.qtcreator
+/aos-client
+/aos-server
+/theory
